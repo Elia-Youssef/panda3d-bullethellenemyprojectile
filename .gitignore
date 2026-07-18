@@ -1,0 +1,64 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local environment files
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Test, coverage, type-checking, and lint output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+*.zip
+*.tar.gz
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Generated QA evidence
+tests/shots/
+tests/_screens/
+tests/artifacts/
+
+# Private execution and delivery records
+provided/
+TASK-BRIEF.md
+REMEDIATION-PROMPT.md
+EXECUTION-LOG.md
+BUILD-ORDER.md
+QUALITY-REPORT.md
+AUDIT-TRACKER.md
+
+# Documentation images are intentionally trackable. Do not add broad image rules.
