@@ -10,6 +10,8 @@ generated in code from procedural geometry, flat colors, and built-in text. It
 does not load external models, textures, audio, fonts, animations, or network
 resources.
 
+![First-Person Bullet Response Arena gameplay](docs/images/arena-overview.png)
+
 ## Features
 
 - First-person mouse look with clamped pitch and a centered crosshair.
@@ -130,6 +132,16 @@ The attack classes do not rely on color alone. Cyan attacks are spherical,
 magenta attacks form a wide wall, and orange attacks use a floor warning zone.
 Each source enemy also has a distinct label and procedural silhouette.
 
+## Screenshots
+
+| Cyan projectile fan | Magenta wall |
+|---|---|
+| ![Cyan projectile fan approaching the player](docs/images/cyan-volley.png) | ![Magenta wall spanning the arena](docs/images/magenta-wall.png) |
+
+| Orange warning zone | Defeat state |
+|---|---|
+| ![Orange warning zone locked to the arena floor](docs/images/orange-warning.png) | ![Defeat state waiting for a complete reset](docs/images/defeat.png) |
+
 ## Round progression
 
 The encounter runs in this order:
@@ -171,6 +183,7 @@ hud.py            HUD fields, crosshair, combat messages, and hit feedback
 Config.prc        Window title, resolution, and disabled audio backend
 requirements.txt  Panda3D runtime dependency
 README.md         Installation, gameplay, verification, and project notes
+docs/images/      Curated public gameplay screenshots
 ```
 
 ## Automated verification
@@ -224,8 +237,8 @@ commercial game names, characters, locations, logos, or interface elements.
 The task documentation names `First Person Bullet Arena.png` as a visual
 reference only. That image is not included, imported, loaded, displayed, or used
 as a runtime asset, and the arena and HUD are not traced from it. Reviewed
-documentation screenshots may be added under `docs/images/`; they are not
-runtime dependencies.
+documentation screenshots are stored under `docs/images/`; they are not runtime
+dependencies.
 
 ## Scope and limitations
 
